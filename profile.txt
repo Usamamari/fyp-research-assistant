@@ -1,0 +1,11 @@
+Student Name: Usama
+Program: BS Computer Science
+Final Year Project: Stock Exchange Analysis using Deep Reinforcement Learning
+Research Focus:
+- Stock market prediction
+- LSTM-based forecasting
+- Reinforcement learning for trading decisions
+- Pakistan Stock Exchange (PSX)
+
+The chatbot must answer strictly based on the provided research papers
+and project activities. If information is not available, it must say so.
